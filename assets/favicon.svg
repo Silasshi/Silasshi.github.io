@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+  <radialGradient id="bg" cx="50%" cy="46%" r="62%">
+    <stop offset="0" stop-color="#132f66"/><stop offset="0.55" stop-color="#07122c"/><stop offset="1" stop-color="#02050c"/>
+  </radialGradient>
+  <linearGradient id="ln" x1="0.15" y1="0" x2="0.85" y2="1">
+    <stop offset="0" stop-color="#c9f0ff"/><stop offset="0.5" stop-color="#6cc4ff"/><stop offset="1" stop-color="#3a6dff"/>
+  </linearGradient>
+  <radialGradient id="core" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#ffffff" stop-opacity="1"/>
+    <stop offset="0.18" stop-color="#f2fbff" stop-opacity="0.95"/>
+    <stop offset="0.42" stop-color="#8fd3ff" stop-opacity="0.45"/>
+    <stop offset="1" stop-color="#8fd3ff" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur in="SourceGraphic" stdDeviation="3.2" result="b1"/>
+    <feGaussianBlur in="SourceGraphic" stdDeviation="8.32" result="b2"/>
+    <feMerge><feMergeNode in="b2"/><feMergeNode in="b1"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <clipPath id="clip"><rect x="0" y="0" width="512" height="512" rx="112"/></clipPath>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2"/></filter>
+</defs>
+  <rect x="0" y="0" width="512" height="512" rx="112" fill="url(#bg)"/>
+  
+  
+  <g fill="none" stroke="url(#ln)" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"><circle cx="256" cy="256" r="190" stroke-width="20"/><path d="M256.00,66.00L351.00,420.54M351.00,91.46L256.00,446.00M420.54,161.00L161.00,420.54M446.00,256.00L91.46,351.00M420.54,351.00L66.00,256.00M351.00,420.54L91.46,161.00M256.00,446.00L161.00,91.46M161.00,420.54L256.00,66.00M91.46,351.00L351.00,91.46M66.00,256.00L420.54,161.00M91.46,161.00L446.00,256.00M161.00,91.46L420.54,351.00" stroke-width="13"/></g>
+  
+  
+  <circle cx="256" cy="256" r="104.00" fill="url(#core)" opacity="0.55"/>
+  <circle cx="256" cy="256" r="64.00" fill="url(#core)"/>
+  <g fill="#ffffff" filter="url(#soft)" opacity="0.85">
+    <path d="M256.00,186.00Q261.00,251.00 326.00,256.00Q261.00,261.00 256.00,326.00Q251.00,261.00 186.00,256.00Q251.00,251.00 256.00,186.00Z"/>
+    <path d="M256.00,220.00Q259.00,253.00 292.00,256.00Q259.00,259.00 256.00,292.00Q253.00,259.00 220.00,256.00Q253.00,253.00 256.00,220.00Z" transform="rotate(45 256 256)"/>
+  </g>
+  <g fill="#ffffff"><path d="M256.00,190.00Q259.60,252.40 322.00,256.00Q259.60,259.60 256.00,322.00Q252.40,259.60 190.00,256.00Q252.40,252.40 256.00,190.00Z"/><path d="M256.00,224.00Q258.40,253.60 288.00,256.00Q258.40,258.40 256.00,288.00Q253.60,258.40 224.00,256.00Q253.60,253.60 256.00,224.00Z" transform="rotate(45 256 256)"/></g>
+  <circle cx="256" cy="256" r="6.00" fill="#ffffff"/>
+</svg>
