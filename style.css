@@ -93,7 +93,20 @@ h2 {
 
 ul { list-style: none; padding: 0; margin: 0; }
 
-.pubs li { margin: 0 0 14px 6px; }
+.pubs li { margin: 0 0 18px 6px; display: flex; gap: 16px; align-items: center; }
+.pubs .pub-icon {
+  flex: none;
+  width: 76px;
+  height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--bg);
+}
+.pubs .pub-icon img { width: 58px; height: 58px; object-fit: contain; }
+.pubs .pub-body { flex: 1; min-width: 0; }
 .pubs p { margin: 0; font-size: 13.5px; }
 .pubs .title { font-weight: 600; }
 .pubs .authors { color: var(--muted); }
@@ -126,5 +139,8 @@ footer {
   .icons { justify-content: center; }
   nav { gap: 16px; }
   .logo { font-size: 16px; }
+  .pubs li { gap: 12px; }
+  .pubs .pub-icon { width: 56px; height: 56px; }
+  .pubs .pub-icon img { width: 42px; height: 42px; }
   footer { flex-direction: column; gap: 6px; }
 }
